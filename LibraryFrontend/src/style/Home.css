@@ -1,0 +1,6 @@
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+  /* No margins here - Layout.css handles it */
+}

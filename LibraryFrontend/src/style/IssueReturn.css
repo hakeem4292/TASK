@@ -1,0 +1,161 @@
+/* =============================
+   PAGE BASE STYLE
+============================= */
+
+.issue-page, .return-page {
+  padding: 25px;
+  margin-left: 270px; /* same as sidebar */
+  margin-top: 60px;   /* same as navbar */
+  font-family: "Inter", sans-serif;
+}
+
+/* Page Title */
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.page-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* =============================
+   FORM BOX
+============================= */
+
+.form-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  max-width: 550px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Select Dropdown */
+.form-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.form-select:focus {
+  border-color: #4F8CFF;
+  box-shadow: 0 0 4px rgba(79,140,255,0.4);
+}
+
+/* Submit Button */
+.submit-btn {
+  background: #4F8CFF;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.submit-btn:hover {
+  background: #3a74d4;
+}
+
+/* =============================
+   RETURN BOOK LIST
+============================= */
+
+.return-list {
+  margin-top: 20px;
+}
+
+.return-card {
+  background: #ffffff;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.25s ease-in-out;
+}
+
+.return-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transform: translateY(-3px);
+}
+
+.return-info p {
+  margin: 3px 0;
+  font-size: 15px;
+}
+
+.return-btn {
+  background: #34A853;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.return-btn:hover {
+  background: #2f8e47;
+}
+
+/* =============================
+   EMPTY STATE
+============================= */
+
+.empty-state {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0f4ff;
+  border-radius: 10px;
+  text-align: center;
+  color: #4F8CFF;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .issue-page, .return-page {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .form-box {
+    max-width: 100%;
+  }
+
+  .return-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .return-btn {
+    margin-top: 10px;
+    width: 100%;
+  }
+}

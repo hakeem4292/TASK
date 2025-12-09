@@ -1,0 +1,68 @@
+/* ===========================
+   BOOK CARD (ADMIN DASHBOARD STYLE)
+=========================== */
+
+/* Book.css - Add to .product-card */
+.product-card {
+  width: 180px;
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  transition: 0.25s ease-in-out;
+  flex-shrink: 0; /* ← Add this to prevent shrinking */
+}
+
+.product-card:hover {
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-3px);
+}
+
+/* BOOK IMAGE */
+.product-img {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+/* BOOK TITLE */
+.product-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Quantity / Copies */
+.product-desc {
+  font-size: 13px;
+  color: #555;
+}
+
+/* BOTTOM AREA */
+.product-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.product-btn {
+  padding: 6px 14px;
+  background: #6fa4ff;       /* sidebar theme color */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.product-btn:hover {
+  background: #508df2;
+}

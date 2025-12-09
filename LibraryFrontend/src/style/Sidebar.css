@@ -1,0 +1,92 @@
+/* ===========================
+   SIDEBAR WRAPPER
+=========================== */
+
+/* Add to your Sidebar.css or modify Sidebar styling */
+.sidebar {
+    background: #71a7ff;  
+  position: fixed;
+  left: 0;
+  top: 60px; /* Below navbar */
+  width: 250px;
+  height: calc(100vh - 60px);
+  z-index: 100;
+  /* Your existing sidebar styles */
+}
+
+/* Adjust layout-content margin when sidebar is fixed */
+.layout-content {
+  margin-left: 250px; /* Same as sidebar width */
+  /* Other styles remain */
+}
+
+/* ===========================
+   STAFF SECTION
+=========================== */
+.staff-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.staff-section img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
+
+.staff-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.details-link {
+  font-size: 14px;
+  color: #e8e8e8;
+  cursor: pointer;
+}
+
+.details-link:hover {
+  text-decoration: underline;
+}
+
+
+/* ===========================
+   MENU LINKS
+=========================== */
+.menu {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.menu a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-size: 17px;
+  color: white;
+  width: 100%;
+  transition: 0.25s ease;
+  border-left: 4px solid transparent;
+}
+
+/* Hover effect */
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-left: 4px solid white;
+  padding-left: 24px;
+}
+
+
+/* Active Link Style (optional) */
+.active-link {
+  background: rgba(255, 255, 255, 0.25);
+  border-left: 4px solid #fff;
+  font-weight: bold;
+  padding-left: 24px;
+}

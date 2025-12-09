@@ -1,0 +1,22 @@
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden; /* Prevent double scrollbars */
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden; /* Prevent overflow */
+}
+
+.layout-content {
+  flex: 1;
+  padding: 25px;
+  margin-top: 60px; /* same as navbar height */
+  overflow-y: auto; /* Only vertical scrolling */
+  height: calc(100vh - 60px); /* Full height minus navbar */
+  box-sizing: border-box;
+  width: 100%; /* Ensure full width */
+}

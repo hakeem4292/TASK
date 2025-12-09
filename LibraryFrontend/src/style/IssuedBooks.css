@@ -1,0 +1,270 @@
+/* IssuedBooks.css */
+.issued-books-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.issued-header {
+  margin-bottom: 30px;
+}
+
+.issued-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 16px;
+  margin: 0;
+}
+
+.issued-table-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.issued-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.issued-table thead {
+  background: #71a7ff;
+}
+
+.issued-table th {
+  padding: 16px 20px;
+  text-align: left;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1px solid #5d94e5;
+}
+
+.issued-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+.issued-table tbody tr:hover {
+  background: #f8fafd;
+}
+
+.issued-table td {
+  padding: 16px 20px;
+  color: #333;
+  font-size: 14px;
+}
+
+.serial-no {
+  font-weight: 600;
+  color: #666;
+  width: 60px;
+}
+
+.book-name {
+  font-weight: 500;
+}
+
+.borrowed-user {
+  color: #444;
+}
+
+.picked-date,
+.expire-date {
+  color: #555;
+}
+
+.actions {
+  width: 150px;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-right: 8px;
+}
+
+.view-btn {
+  background: #e8f0ff;
+  color: #71a7ff;
+}
+
+.view-btn:hover {
+  background: #d6e4ff;
+}
+
+.return-btn {
+  background: #e8f7ef;
+  color: #2e7d32;
+}
+
+.return-btn:hover {
+  background: #d4edda;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .issued-books-page {
+    padding: 15px;
+  }
+  
+  .issued-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .issued-table th,
+  .issued-table td {
+    padding: 12px 15px;
+  }
+  
+  .action-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .issued-header h1 {
+    font-size: 24px;
+  }
+  
+  .subtitle {
+    font-size: 14px;
+  }
+}
+/* ReturnBook specific styles */
+.return-page {
+  padding: 20px;
+}
+
+.return-list {
+  display: grid;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.return-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #3498db;
+}
+
+.return-info h4 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.info-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+}
+
+.due-status {
+  margin-top: 10px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.due-status.overdue {
+  background: #ffeaea;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.due-status.due-today {
+  background: #fff8e1;
+  color: #f39c12;
+  border: 1px solid #f39c12;
+}
+
+.due-status.due-soon {
+  background: #e8f4fd;
+  color: #3498db;
+  border: 1px solid #3498db;
+}
+
+.return-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  min-width: 120px;
+}
+
+.return-btn:hover {
+  background: #229954;
+}
+
+.return-btn:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.empty-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.refresh-btn, .retry-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255,255,255,.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

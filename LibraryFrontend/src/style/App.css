@@ -1,0 +1,39 @@
+  .navbarrr{
+display: flex;
+  flex-direction: column;
+  height: 100vh;
+  }
+
+/* Whole page wrapper */
+.navbarrr {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;   /* Full screen height */
+}
+
+/* Wrapper for Sidebar + Home content */
+.main-home {
+  display: flex;
+  flex: 1;        /* Take remaining height after navbar */
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #f4f4f4;
+  height: 100%;   /* Fill full screen height */
+  padding: 20px;
+}
+
+/* Content area */
+.books-grid,
+.bookscard {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+
+
+
