@@ -226,7 +226,7 @@ router.get("/overdue-records", async (req, res) => {
     res.status(500).send("Server Error");
   }
 });
-router.get("/books", async (req, res) => {
+router.get("/books",auth, async (req, res) => {
   try {
     const books = await Book.find();
     res.json(books); 

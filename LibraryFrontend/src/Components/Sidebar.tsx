@@ -10,7 +10,7 @@ const Sidebar: React.FC = () => {
           src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
           alt="profile"
         />
-        <p className="staff-name">Staff Name</p>
+        <p className="staff-name">Staff </p>
         <p className="details-link">Details</p>
       </div>
 

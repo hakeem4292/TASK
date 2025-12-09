@@ -5,7 +5,6 @@ import Layout from './Components/Layout'
 import UsersPage from './pages/UsersPage'
 import AddUserPage from './pages/AddUser'
 import IssuedBooks from './pages/IssuedBooks'
-import BorrowerHistory from './pages/BorrowerHistory'
 import AddBook from './pages/AddBook'
 import OverdueBooks from './pages/OverdueRecords'
 import IssueBook from './pages/IssueBook'
@@ -27,7 +26,6 @@ function App() {
           <Route path="addbook" element={<AddBook />} />
           <Route path="issued-books" element={<IssuedBooks />} />
           <Route path="overdue-records" element={<OverdueBooks />} />
-          <Route path="borrower/:id/history" element={<BorrowerHistory />} />
           <Route path="issue-book" element={<IssueBook />} />
           <Route path="return-book" element={<ReturnBook />} />
         </Route>
